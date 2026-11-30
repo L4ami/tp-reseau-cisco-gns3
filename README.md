@@ -21,6 +21,8 @@ Tous les TP utilisent **le même projet GNS3**, qui évolue d'un TP à l'autre a
 | 3 | Switching avancé (PNETLab) | 3 switchs IOL L2 : STP/RSTP, Rapid PVST+ par VLAN, EtherChannel LACP, port-security, BPDU/Root Guard, DHCP Snooping | ✅ | [`tp3-switching-avance/`](tp3-switching-avance/) |
 | 4 | Routage (PNETLab) | 3 routeurs IOL L3 : routage statique, DHCP + relais, NAT/PAT et NAT statique, ACL étendue | ✅ | [`tp4-routage/`](tp4-routage/) |
 
+📄 **Rendu unique des « TP Avancés Switching et Routing » (TP1 à TP8, PNETLab)** : [`RENDU-TP1-a-TP8-HackMD.md`](RENDU-TP1-a-TP8-HackMD.md). Il regroupe les dossiers 3 et 4.
+
 Chaque dossier contient le rendu (`RENDU-HackMD.md`), les captures d'écran qui servent de preuves et, quand l'énoncé le demande, les configurations exportées.
 
 ---
