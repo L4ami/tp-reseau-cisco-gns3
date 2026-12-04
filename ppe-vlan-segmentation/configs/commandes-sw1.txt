@@ -1,0 +1,24 @@
+! Configuration du switch SW1 (Cisco IOL L2 15.2) - PPE Projet 2, segmentation en VLAN
+! Paul Giocanti, classe E1B, GIT, 4 décembre 2026
+!
+enable
+configure terminal
+vlan 10
+ name COMPTA
+vlan 20
+ name EMPLOYES
+exit
+interface range ethernet 0/0 - 1
+ switchport mode access
+ switchport access vlan 10
+interface range ethernet 0/2 - 3
+ switchport mode access
+ switchport access vlan 20
+end
+copy running-config startup-config
+!
+! Postes (VPCS), une commande par poste, suivie de "save" :
+!   VPC1 : ip 192.168.1.11/24   (VLAN 10, port e0/0)
+!   VPC2 : ip 192.168.1.12/24   (VLAN 10, port e0/1)
+!   VPC3 : ip 192.168.1.13/24   (VLAN 20, port e0/2)
+!   VPC4 : ip 192.168.1.14/24   (VLAN 20, port e0/3)
